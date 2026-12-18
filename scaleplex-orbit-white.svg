@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="ScalePlex Orchestrator">
+  <defs>
+    <linearGradient id="teal" x2="0.35" y2="1"><stop stop-color="#37e3e6"/><stop offset="1" stop-color="#009eb7"/></linearGradient>
+    <radialGradient id="navy" cx=".25" cy=".15" r=".88"><stop stop-color="#183769"/><stop offset="1" stop-color="#06172f"/></radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="64" fill="#F3632D"/>
+  <g id="orbit">
+    <animateTransform attributeName="transform" type="rotate" from="0 256 256" to="360 256 256" dur="12s" repeatCount="indefinite"/>
+    <g transform="rotate(0 256 256)">
+      <circle cx="256" cy="84" r="32" fill="#fff"/><circle cx="256" cy="84" r="26" fill="#F3632D"/><circle cx="256" cy="84" r="8" fill="white"/>
+      <path d="M256 126v.1m0 11v.1m0 11v.1m0 11v.1" stroke="#fff" stroke-linecap="round" stroke-width="7"/>
+    </g>
+    <g transform="rotate(60 256 256)">
+      <circle cx="256" cy="84" r="32" fill="#fff"/><circle cx="256" cy="84" r="26" fill="#F3632D"/><circle cx="256" cy="84" r="8" fill="white"/>
+      <path d="M256 126v.1m0 11v.1m0 11v.1m0 11v.1" stroke="#fff" stroke-linecap="round" stroke-width="7"/>
+    </g>
+    <g transform="rotate(120 256 256)">
+      <circle cx="256" cy="84" r="32" fill="#fff"/><circle cx="256" cy="84" r="26" fill="#F3632D"/><circle cx="256" cy="84" r="8" fill="white"/>
+      <path d="M256 126v.1m0 11v.1m0 11v.1m0 11v.1" stroke="#fff" stroke-linecap="round" stroke-width="7"/>
+    </g>
+    <g transform="rotate(180 256 256)">
+      <circle cx="256" cy="84" r="32" fill="#fff"/><circle cx="256" cy="84" r="26" fill="#F3632D"/><circle cx="256" cy="84" r="8" fill="white"/>
+      <path d="M256 126v.1m0 11v.1m0 11v.1m0 11v.1" stroke="#fff" stroke-linecap="round" stroke-width="7"/>
+    </g>
+    <g transform="rotate(240 256 256)">
+      <circle cx="256" cy="84" r="32" fill="#fff"/><circle cx="256" cy="84" r="26" fill="#F3632D"/><circle cx="256" cy="84" r="8" fill="white"/>
+      <path d="M256 126v.1m0 11v.1m0 11v.1m0 11v.1" stroke="#fff" stroke-linecap="round" stroke-width="7"/>
+    </g>
+    <g transform="rotate(300 256 256)">
+      <circle cx="256" cy="84" r="32" fill="#fff"/><circle cx="256" cy="84" r="26" fill="#F3632D"/><circle cx="256" cy="84" r="8" fill="white"/>
+      <path d="M256 126v.1m0 11v.1m0 11v.1m0 11v.1" stroke="#fff" stroke-linecap="round" stroke-width="7"/>
+    </g>
+  </g>
+  <g id="hub">
+    <circle cx="256" cy="256" r="87" fill="#fff"/><circle cx="256" cy="256" r="77" fill="#F3632D"/>
+    <path fill="white" d="M212 233Q212 223 221 228L257 251Q264 256 257 261L221 284Q212 289 212 279Z"/>
+    <path d="M272 241V271 M285 225V287 M298 235V277 M311 244V268 M324 253V259" stroke="white" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>
